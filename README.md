@@ -1,12 +1,12 @@
 # ZonaFit - Sistema de Gestión de Gimnasio
 
 ![Java](https://img.shields.io/badge/Java-21-blue)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-green)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue)
-![JSF](https://img.shields.io/badge/JSF-2.3-orange)
-![PrimeFaces](https://img.shields.io/badge/PrimeFaces-12-red)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-green)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue)
+![JSF](https://img.shields.io/badge/JSF-orange)
+![PrimeFaces](https://img.shields.io/badge/PrimeFaces-red)
 ![Swing](https://img.shields.io/badge/Swing-FlatLaf-yellow)
-![Maven](https://img.shields.io/badge/Maven-3.8-purple)
+![Maven](https://img.shields.io/badge/Maven-purple)
 
 ## Descripción
 
@@ -34,5 +34,3 @@ ZonaFit es una aplicación desarrollada en Java con Spring Boot que permite la g
 | PrimeFaces |Componentes UI web |
 | Swing + FlatLaf |Interface desktop |
 | Maven |Gestión de dependencias |
-
-## 📁 Estructura del Proyecto
